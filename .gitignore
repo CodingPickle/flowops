@@ -16,3 +16,6 @@ dist/
 .DS_Store
 .vscode/
 Thumbs.db
+
+# Pytest
+.pytest_cache/
