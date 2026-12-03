@@ -9,3 +9,5 @@ def test_health_check():
     
     assert response.status_code == 200
     assert response.json() == {"status": "ok"}
+
+# This test checks that the health check endpoint returns a 200 status code and the expected JSON response.
